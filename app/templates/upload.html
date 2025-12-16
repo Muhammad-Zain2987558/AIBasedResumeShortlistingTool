@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload Resumes | AI Resume Shortlister</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div><strong>AI Resume Shortlister</strong></div>
+        <div>
+            <a href="{{ url_for('index') }}">Home</a>
+            <a href="{{ url_for('upload') }}">Upload</a>
+            <a href="{{ url_for('about') }}">About</a>
+        </div>
+    </div>
+
+    <!-- FLASH MESSAGES -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            <div class="flash-container">
+                {% for category, message in messages %}
+                    <div class="alert alert-{{ category }}">{{ message }}</div>
+                {% endfor %}
+            </div>
+        {% endif %}
+    {% endwith %}
+
+    <!-- UPLOAD FORM -->
+    <div class="upload-container">
+        <h2>📂 Upload Job Description & Resumes</h2>
+        <form method="POST" enctype="multipart/form-data">
+            {{ form.hidden_tag() }}
+
+            <div class="form-group">
+                <label for="job_description"><strong>Job Description</strong></label>
+                <textarea name="job_description" id="job_description" placeholder="Paste your job description here..." required></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="resumes"><strong>Upload Resumes</strong></label><br>
+                <input type="file" name="resumes" id="resumes" multiple required>
+            </div>
+
+            <div class="button-group">
+                <button type="submit" class="btn-primary">Shortlist Candidates</button>
+                <a href="{{ url_for('index') }}" class="btn-secondary">← Back to Home</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

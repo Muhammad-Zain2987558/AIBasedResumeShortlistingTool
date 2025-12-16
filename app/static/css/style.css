@@ -1,0 +1,276 @@
+/* ---------- GLOBAL STYLES ---------- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f2f7fb;
+    margin: 0;
+    color: #333;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+    background: linear-gradient(90deg, #00796b, #004d40);
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #c8e6c9;
+}
+
+/* ---------- PAGE HEADINGS ---------- */
+h1, h2 {
+    text-align: center;
+    color: #004d40;
+    margin-top: 30px;
+}
+
+/* ---------- HOME PAGE ---------- */
+.home-container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.home-container a button {
+    padding: 12px 25px;
+    background-color: #00796b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.home-container a button:hover {
+    background-color: #004d40;
+}
+
+/* ---------- UPLOAD FORM ---------- */
+.upload-container {
+    width: 60%;
+    background-color: white;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.upload-container textarea {
+    width: 100%;
+    height: 150px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 15px;
+    resize: none;
+    margin-bottom: 20px;
+}
+
+.upload-container input[type="file"] {
+    margin-top: 10px;
+    border: none;
+}
+
+.upload-container button {
+    background: #00796b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.upload-container button:hover {
+    background-color: #004d40;
+}
+
+/* ---------- RESULTS TABLE ---------- */
+.results-container {
+    width: 80%;
+    margin: 50px auto;
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ccc;
+}
+
+th {
+    background-color: #00796b;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f7fb;
+}
+
+tr:hover {
+    background-color: #e0f2f1;
+    transition: 0.2s;
+}
+
+/* ---------- BACK BUTTON ---------- */
+.back-btn {
+    display: inline-block;
+    background-color: #004d40;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    margin-top: 20px;
+    text-decoration: none;
+}
+
+.back-btn:hover {
+    background-color: #00796b;
+}
+
+canvas {
+    display: block;
+    margin: 0 auto;
+    max-width: 90%;
+}
+
+.results-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.results-container table {
+    margin-bottom: 40px;
+}
+/* ---------------- FORM STYLING ---------------- */
+
+.upload-container {
+    width: 60%;
+    max-width: 700px;
+    background-color: white;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.upload-container h2 {
+    text-align: center;
+    color: #004d40;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+textarea {
+    width: 100%;
+    height: 160px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    resize: none;
+    transition: border-color 0.3s ease;
+}
+
+textarea:focus {
+    border-color: #00796b;
+    outline: none;
+}
+
+input[type="file"] {
+    display: block;
+    padding: 8px 0;
+    font-size: 15px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Primary Button */
+.btn-primary {
+    background-color: #00796b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #004d40;
+}
+
+/* Secondary Button */
+.btn-secondary {
+    background-color: white;
+    color: #00796b;
+    border: 2px solid #00796b;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #00796b;
+    color: white;
+}
+
+/* Flash Message Styling */
+.flash-container {
+    width: 60%;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.alert {
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
